@@ -1,0 +1,1 @@
+If you think something is incorrect in this wiki, [open an issue](https://github.com/its-mrarsikk/bloxstrap/issues).
