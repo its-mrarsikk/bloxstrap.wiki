@@ -1,0 +1,7 @@
+# <img src="https://raw.githubusercontent.com/bloxstraplabs/bloxstrap/main/Images/Bloxstrap.png" alt="Bloxstrap logo" width="5%"> Home
+> [!IMPORTANT]
+> This wiki only documents features specific to this fork. For help on other features, refer to the [Bloxstrap wiki](https://github.com/bloxstraplabs/bloxstrap/wiki).
+## Feature documentation
+placeholder
+## Installation
+placeholder
