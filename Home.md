@@ -4,4 +4,4 @@
 ## Feature documentation
 placeholder
 ## Installation
-placeholder
+- [Building from source](../Building%20from%20source)
