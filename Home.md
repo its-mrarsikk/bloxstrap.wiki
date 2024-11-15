@@ -4,4 +4,4 @@
 ## Feature documentation
 placeholder
 ## Installation
-- [Building from source](../Building%20from%20source)
+- [Building from source](/its-mrarsikk/bloxstrap/wiki/Building%20from%20source)
