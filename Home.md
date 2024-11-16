@@ -4,4 +4,5 @@
 ## Feature documentation
 placeholder
 ## Installation
+- [Switching to this fork and back](/its-mrarsikk/bloxstrap/wiki/Switching%20to%20this%20fork%20and%20back)
 - [Building from source](/its-mrarsikk/bloxstrap/wiki/Building%20from%20source)
